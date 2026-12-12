@@ -2,4 +2,4 @@
 
 Sort of like google.
 
-therdcharpi-hub.github.io/charpi/
+https://therdcharpi-hub.github.io/charpi/
